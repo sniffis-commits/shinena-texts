@@ -1,7 +1,7 @@
 {
-  "version": 1,
-  "generatedAt": "2026-11-16T21:24:33.052Z",
-  "totalBytes": 11388067,
+  "version": 2,
+  "generatedAt": "2026-12-16T16:21:09.971Z",
+  "totalBytes": 11367423,
   "corpora": [
     {
       "id": "mishna",
@@ -532,85 +532,85 @@
           "title": "הלכות עבודה זרה וחוקות הגויים",
           "chapters": 12,
           "file": "rambam-avodah-zarah.json",
-          "bytes": 194063
+          "bytes": 192323
         },
         {
           "id": "rambam-berakhot",
           "title": "הלכות ברכות",
           "chapters": 11,
           "file": "rambam-berakhot.json",
-          "bytes": 175390
+          "bytes": 175150
         },
         {
           "id": "rambam-chametz",
           "title": "הלכות חמץ ומצה",
           "chapters": 8,
           "file": "rambam-chametz.json",
-          "bytes": 116369
+          "bytes": 115574
         },
         {
           "id": "rambam-deot",
           "title": "הלכות דעות",
           "chapters": 7,
           "file": "rambam-deot.json",
-          "bytes": 109707
+          "bytes": 108687
         },
         {
           "id": "rambam-keriat-shema",
           "title": "הלכות קריאת שמע",
           "chapters": 4,
           "file": "rambam-keriat-shema.json",
-          "bytes": 54787
+          "bytes": 54592
         },
         {
           "id": "rambam-melakhim",
           "title": "הלכות מלכים ומלחמותיהם",
           "chapters": 12,
           "file": "rambam-melakhim.json",
-          "bytes": 144585
+          "bytes": 142185
         },
         {
           "id": "rambam-shabbat",
           "title": "הלכות שבת",
           "chapters": 30,
           "file": "rambam-shabbat.json",
-          "bytes": 661550
+          "bytes": 661025
         },
         {
           "id": "rambam-talmud-torah",
           "title": "הלכות תלמוד תורה",
           "chapters": 7,
           "file": "rambam-talmud-torah.json",
-          "bytes": 94851
+          "bytes": 93891
         },
         {
           "id": "rambam-tefillah",
           "title": "הלכות תפילה וברכת כהנים",
           "chapters": 15,
           "file": "rambam-tefillah.json",
-          "bytes": 260051
+          "bytes": 257621
         },
         {
           "id": "rambam-teshuvah",
           "title": "הלכות תשובה",
           "chapters": 10,
           "file": "rambam-teshuvah.json",
-          "bytes": 127240
+          "bytes": 125395
         },
         {
           "id": "rambam-yesodei-hatorah",
           "title": "הלכות יסודי התורה",
           "chapters": 10,
           "file": "rambam-yesodei-hatorah.json",
-          "bytes": 138601
+          "bytes": 137026
         }
       ],
       "chunks": [
         {
           "file": "rambam-1.zip",
-          "bytes": 370731,
-          "sha256": "81c239524bd9a7a15e092f40505eee2c92eb8019a65d5b6d3cf771ec8fe67b68",
-          "uncompressedBytes": 2077194,
+          "bytes": 369793,
+          "sha256": "f29887df0dc3a22a903c7bc1bd2fd564fe021503ad70c0784aa9d13e829da629",
+          "uncompressedBytes": 2063469,
           "packs": [
             "rambam-avodah-zarah",
             "rambam-berakhot",
@@ -636,36 +636,36 @@
           "title": "שולחן ערוך — חושן משפט",
           "chapters": 427,
           "file": "shua-choshen-mishpat.json",
-          "bytes": 2989539
+          "bytes": 2950515
         },
         {
           "id": "shua-even-haezer",
           "title": "שולחן ערוך — אבן העזר",
           "chapters": 178,
           "file": "shua-even-haezer.json",
-          "bytes": 1307494
+          "bytes": 1290534
         },
         {
           "id": "shua-orach-chayim",
           "title": "שולחן ערוך — אורח חיים",
           "chapters": 697,
           "file": "shua-orach-chayim.json",
-          "bytes": 2647726
+          "bytes": 2607413
         },
         {
           "id": "shua-yoreh-deah",
           "title": "שולחן ערוך — יורה דעה",
           "chapters": 402,
           "file": "shua-yoreh-deah.json",
-          "bytes": 2622530
+          "bytes": 2585793
         }
       ],
       "chunks": [
         {
           "file": "shua-1.zip",
-          "bytes": 1353980,
-          "sha256": "9ccdeeaefd818eafca0901d45b4ad5f2e6fd92c08558d4ef24e7fb0dc2bdb78c",
-          "uncompressedBytes": 6944759,
+          "bytes": 1344217,
+          "sha256": "5cc85b5ea89df4d85437c643531c198eb9bfc082d668793deab089b5bf1dc153",
+          "uncompressedBytes": 6848462,
           "packs": [
             "shua-choshen-mishpat",
             "shua-even-haezer",
@@ -674,9 +674,9 @@
         },
         {
           "file": "shua-2.zip",
-          "bytes": 518137,
-          "sha256": "a8c4f54fb07a550af05b05996aa4571c96b4c27742d638cc6d4e22d28a6f83f6",
-          "uncompressedBytes": 2622530,
+          "bytes": 514428,
+          "sha256": "57acb0e2a74b61e4e217be94e925dfdfa6663c09eced41525dce0b250a5d63f6",
+          "uncompressedBytes": 2585793,
           "packs": [
             "shua-yoreh-deah"
           ]
@@ -825,7 +825,7 @@
           "title": "מסכת מנחות (בבלי)",
           "chapters": 109,
           "file": "talmud-menachot.json",
-          "bytes": 1836361
+          "bytes": 1836360
         },
         {
           "id": "talmud-moed-katan",
@@ -993,9 +993,9 @@
         },
         {
           "file": "talmud-4.zip",
-          "bytes": 1154679,
-          "sha256": "de1122cabbffff5bc8150a2cc51100e5c88af71b3282478724fbe06e31222491",
-          "uncompressedBytes": 7656933,
+          "bytes": 1154673,
+          "sha256": "2169ec72f06256ee736f9eced03dbe3e3c1cd713487664ad66ceecf325083f8d",
+          "uncompressedBytes": 7656932,
           "packs": [
             "talmud-menachot",
             "talmud-moed-katan",
@@ -1044,154 +1044,154 @@
           "title": "ספר עמוס",
           "chapters": 9,
           "file": "tanakh-amos.json",
-          "bytes": 58860
+          "bytes": 58790
         },
         {
           "id": "tanakh-bamidbar",
           "title": "ספר במדבר",
           "chapters": 36,
           "file": "tanakh-bamidbar.json",
-          "bytes": 505421
+          "bytes": 503957
         },
         {
           "id": "tanakh-bereshit",
           "title": "ספר בראשית",
           "chapters": 50,
           "file": "tanakh-bereshit.json",
-          "bytes": 615771
+          "bytes": 614003
         },
         {
           "id": "tanakh-chaggai",
           "title": "ספר חגי",
           "chapters": 2,
           "file": "tanakh-chaggai.json",
-          "bytes": 16735
+          "bytes": 16620
         },
         {
           "id": "tanakh-chavakuk",
           "title": "ספר חבקוק",
           "chapters": 3,
           "file": "tanakh-chavakuk.json",
-          "bytes": 21070
+          "bytes": 21042
         },
         {
           "id": "tanakh-daniel",
           "title": "ספר דניאל",
           "chapters": 12,
           "file": "tanakh-daniel.json",
-          "bytes": 168924
+          "bytes": 168173
         },
         {
           "id": "tanakh-devarim",
           "title": "ספר דברים",
           "chapters": 34,
           "file": "tanakh-devarim.json",
-          "bytes": 409881
+          "bytes": 408388
         },
         {
           "id": "tanakh-divrei-hayamim-1",
           "title": "ספר דברי הימים א",
           "chapters": 29,
           "file": "tanakh-divrei-hayamim-1.json",
-          "bytes": 384086
+          "bytes": 382883
         },
         {
           "id": "tanakh-divrei-hayamim-2",
           "title": "ספר דברי הימים ב",
           "chapters": 36,
           "file": "tanakh-divrei-hayamim-2.json",
-          "bytes": 409417
+          "bytes": 407792
         },
         {
           "id": "tanakh-eikhah",
           "title": "מגילת איכה",
           "chapters": 5,
           "file": "tanakh-eikhah.json",
-          "bytes": 54438
+          "bytes": 54119
         },
         {
           "id": "tanakh-esther",
           "title": "מגילת אסתר",
           "chapters": 10,
           "file": "tanakh-esther.json",
-          "bytes": 85152
+          "bytes": 84393
         },
         {
           "id": "tanakh-ezra",
           "title": "ספר עזרא",
           "chapters": 10,
           "file": "tanakh-ezra.json",
-          "bytes": 115651
+          "bytes": 115254
         },
         {
           "id": "tanakh-hoshea",
           "title": "ספר הושע",
           "chapters": 14,
           "file": "tanakh-hoshea.json",
-          "bytes": 74482
+          "bytes": 74298
         },
         {
           "id": "tanakh-iyov",
           "title": "ספר איוב",
           "chapters": 42,
           "file": "tanakh-iyov.json",
-          "bytes": 316344
+          "bytes": 314823
         },
         {
           "id": "tanakh-kohelet",
           "title": "מגילת קהלת",
           "chapters": 12,
           "file": "tanakh-kohelet.json",
-          "bytes": 88558
+          "bytes": 88374
         },
         {
           "id": "tanakh-malakhi",
           "title": "ספר מלאכי",
           "chapters": 3,
           "file": "tanakh-malakhi.json",
-          "bytes": 24549
+          "bytes": 24451
         },
         {
           "id": "tanakh-melakhim-1",
           "title": "ספר מלכים א",
           "chapters": 22,
           "file": "tanakh-melakhim-1.json",
-          "bytes": 374187
+          "bytes": 372455
         },
         {
           "id": "tanakh-melakhim-2",
           "title": "ספר מלכים ב",
           "chapters": 25,
           "file": "tanakh-melakhim-2.json",
-          "bytes": 343824
+          "bytes": 342421
         },
         {
           "id": "tanakh-mikhah",
           "title": "ספר מיכה",
           "chapters": 7,
           "file": "tanakh-mikhah.json",
-          "bytes": 42052
+          "bytes": 41968
         },
         {
           "id": "tanakh-mishlei",
           "title": "ספר משלי",
           "chapters": 31,
           "file": "tanakh-mishlei.json",
-          "bytes": 271874
+          "bytes": 270915
         },
         {
           "id": "tanakh-nachum",
           "title": "ספר נחום",
           "chapters": 3,
           "file": "tanakh-nachum.json",
-          "bytes": 17885
+          "bytes": 17842
         },
         {
           "id": "tanakh-nechemiah",
           "title": "ספר נחמיה",
           "chapters": 13,
           "file": "tanakh-nechemiah.json",
-          "bytes": 169255
+          "bytes": 168727
         },
         {
           "id": "tanakh-ovadiah",
@@ -1205,91 +1205,91 @@
           "title": "מגילת רות",
           "chapters": 4,
           "file": "tanakh-rut.json",
-          "bytes": 36681
+          "bytes": 36582
         },
         {
           "id": "tanakh-shemot",
           "title": "ספר שמות",
           "chapters": 40,
           "file": "tanakh-shemot.json",
-          "bytes": 487557
+          "bytes": 486255
         },
         {
           "id": "tanakh-shir-hashirim",
           "title": "שיר השירים",
           "chapters": 8,
           "file": "tanakh-shir-hashirim.json",
-          "bytes": 45649
+          "bytes": 45361
         },
         {
           "id": "tanakh-shmuel-1",
           "title": "ספר שמואל א",
           "chapters": 31,
           "file": "tanakh-shmuel-1.json",
-          "bytes": 373732
+          "bytes": 371936
         },
         {
           "id": "tanakh-shmuel-2",
           "title": "ספר שמואל ב",
           "chapters": 24,
           "file": "tanakh-shmuel-2.json",
-          "bytes": 312036
+          "bytes": 311016
         },
         {
           "id": "tanakh-shoftim",
           "title": "ספר שופטים",
           "chapters": 21,
           "file": "tanakh-shoftim.json",
-          "bytes": 279854
+          "bytes": 278949
         },
         {
           "id": "tanakh-tehillim",
           "title": "ספר תהלים",
           "chapters": 150,
           "file": "tanakh-tehillim.json",
-          "bytes": 802829
+          "bytes": 794770
         },
         {
           "id": "tanakh-tzefaniah",
           "title": "ספר צפניה",
           "chapters": 3,
           "file": "tanakh-tzefaniah.json",
-          "bytes": 22550
+          "bytes": 22465
         },
         {
           "id": "tanakh-vayikra",
           "title": "ספר ויקרא",
           "chapters": 27,
           "file": "tanakh-vayikra.json",
-          "bytes": 346589
+          "bytes": 345683
         },
         {
           "id": "tanakh-yechezkel",
           "title": "ספר יחזקאל",
           "chapters": 48,
           "file": "tanakh-yechezkel.json",
-          "bytes": 557452
+          "bytes": 554798
         },
         {
           "id": "tanakh-yehoshua",
           "title": "ספר יהושע",
           "chapters": 24,
           "file": "tanakh-yehoshua.json",
-          "bytes": 290416
+          "bytes": 289092
         },
         {
           "id": "tanakh-yeshayahu",
           "title": "ספר ישעיהו",
           "chapters": 66,
           "file": "tanakh-yeshayahu.json",
-          "bytes": 526271
+          "bytes": 524536
         },
         {
           "id": "tanakh-yirmiyahu",
           "title": "ספר ירמיהו",
           "chapters": 52,
           "file": "tanakh-yirmiyahu.json",
-          "bytes": 619517
+          "bytes": 616825
         },
         {
           "id": "tanakh-yoel",
@@ -1303,22 +1303,22 @@
           "title": "ספר יונה",
           "chapters": 4,
           "file": "tanakh-yonah.json",
-          "bytes": 19920
+          "bytes": 19878
         },
         {
           "id": "tanakh-zekhariah",
           "title": "ספר זכריה",
           "chapters": 14,
           "file": "tanakh-zekhariah.json",
-          "bytes": 91792
+          "bytes": 91495
         }
       ],
       "chunks": [
         {
           "file": "tanakh-1.zip",
-          "bytes": 1534204,
-          "sha256": "3fa4859f49a8d3ec683e930cce44ab7f816ef4c615021218a910ca59860b0c6d",
-          "uncompressedBytes": 8132380,
+          "bytes": 1528701,
+          "sha256": "8f7622f8bd4164e9054e50d83570a9f7ce0c5121ea7c41184be7142dbeb863ba",
+          "uncompressedBytes": 8097214,
           "packs": [
             "tanakh-amos",
             "tanakh-bamidbar",
@@ -1358,9 +1358,9 @@
         },
         {
           "file": "tanakh-2.zip",
-          "bytes": 261820,
-          "sha256": "b527ff4db59ec3e6bbb2057176400d6aba9d64ba16d865b5e9cbe3ac0f8c3f72",
-          "uncompressedBytes": 1286119,
+          "bytes": 261095,
+          "sha256": "2c78e7744ac7f77a63db472c57d55ec39cffa682deb0dda7a4960e3718e91ab4",
+          "uncompressedBytes": 1281353,
           "packs": [
             "tanakh-yeshayahu",
             "tanakh-yirmiyahu",
